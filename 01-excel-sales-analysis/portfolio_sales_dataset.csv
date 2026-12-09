@@ -1,0 +1,151 @@
+OrderID,OrderDate,Region,Salesperson,Product,Category,UnitsSold,UnitPriceUGX,DiscountPct,PaymentMethod
+ORD-0101,2026-01-02,Western,Daniel,Office Chair,Furniture,1,374000,0.02,Bank Transfer
+ORD-0025,2026-01-03,Northern,Brian,Office Chair,Furniture,7,388900,0.0,Mobile Money
+ORD-0113,2026-01-04,Western,Brian,Headphones,Electronics,1,122800,0.08,Cash
+ORD-0103,2026-01-07,Eastern,Daniel,Office Chair,Furniture,9,394500,0.0,Mobile Money
+ORD-0114,2026-01-10,Central,Esther,Smartphone,Electronics,9,983100,0.1,Cash
+ORD-0074,2026-01-10,Northern,Alex,Laptop,Electronics,9,2266800,0.0,Cash
+ORD-0006,2026-01-10,Central,Brian,Smartphone,Electronics,7,978700,0.1,Bank Transfer
+ORD-0091,2026-01-12,Western,Daniel,Office Chair,Furniture,3,364100,0.1,Bank Transfer
+ORD-0039,2026-01-12,Northern,Faridah,Desk,Furniture,8,540600,0.1,Cash
+ORD-0136,2026-01-14,Eastern,Daniel,Pen Pack,Stationery,2,11400,0.02,Card
+ORD-0064,2026-01-14,Eastern,Alex,Printer Paper,Stationery,3,17100,0.05,Card
+ORD-0099,2026-01-15,Eastern,Daniel,Smartphone,Electronics,8,993900,0.08,Card
+ORD-0109,2026-01-17,Central,Brian,Office Chair,Furniture,11,397100,0.1,Mobile Money
+ORD-0094,2026-01-19,Eastern,Daniel,Desk,Furniture,7,541600,0.1,Cash
+ORD-0125,2026-01-19,Central,Faridah,Notebook,Stationery,7,8400,0.08,Bank Transfer
+ORD-0073,2026-01-20,Eastern,Faridah,Office Chair,Furniture,5,382900,0.02,Cash
+ORD-0072,2026-01-20,Central,Brian,Smartphone,Electronics,2,900500,0.0,Mobile Money
+ORD-0021,2026-01-21,Eastern,Daniel,Pen Pack,Stationery,10,12200,0.1,Card
+ORD-0100,2026-01-22,Northern,Christine,Desk,Furniture,12,514300,0.0,Cash
+ORD-0022,2026-01-23,Northern,Brian,Desk,Furniture,1,496700,0.05,Mobile Money
+ORD-0024,2026-01-25,Western,Christine,Office Chair,Furniture,5,399600,0.0,Card
+ORD-0089,2026-01-25,Eastern,Esther,Office Chair,Furniture,4,385400,0.0,Cash
+ORD-0014,2026-01-25,Central,Esther,Notebook,Stationery,4,7800,0.08,Bank Transfer
+ORD-0033,2026-01-26,Central,Brian,Laptop,Electronics,8,2292000,0.02,Mobile Money
+ORD-0063,2026-01-26,Northern,Brian,Notebook,Stationery,4,8300,0.1,Mobile Money
+ORD-0032,2026-01-29,Western,Esther,Printer Paper,Stationery,5,17000,0.0,Cash
+ORD-0012,2026-01-31,Central,Christine,Desk,Furniture,8,517700,0.08,Mobile Money
+ORD-0069,2026-01-31,Western,Daniel,Pen Pack,Stationery,12,11400,0.0,Bank Transfer
+ORD-0082,2026-01-31,Western,Esther,Pen Pack,Stationery,3,12000,0.08,Mobile Money
+ORD-0065,2026-01-31,Western,Daniel,Pen Pack,Stationery,1,11400,0.0,Cash
+ORD-0104,2026-01-31,Western,Alex,Desk,Furniture,1,503100,0.08,Cash
+ORD-0013,2026-01-31,Central,Esther,Pen Pack,Stationery,9,12100,0.1,Cash
+ORD-0035,2026-02-01,Central,Brian,Headphones,Electronics,11,113600,0.05,Card
+ORD-0095,2026-02-01,Western,Esther,Printer Paper,Stationery,9,18600,0.02,Bank Transfer
+ORD-0108,2026-02-02,Eastern,Christine,Laptop,Electronics,3,2312600,0.02,Cash
+ORD-0102,2026-02-02,Western,Brian,Smartphone,Electronics,1,911400,0.05,Cash
+ORD-0051,2026-02-03,Western,Brian,Desk,Furniture,4,527600,0.0,Cash
+ORD-0117,2026-02-03,Western,Esther,Headphones,Electronics,10,116600,0.05,Bank Transfer
+ORD-0123,2026-02-03,Eastern,Brian,Laptop,Electronics,2,2303200,0.0,Bank Transfer
+ORD-0124,2026-02-04,Northern,Christine,Desk,Furniture,6,492600,0.05,Cash
+ORD-0142,2026-02-04,Western,Brian,Laptop,Electronics,4,2266400,0.0,Cash
+ORD-0043,2026-02-05,Western,Brian,Printer Paper,Stationery,3,18900,0.0,Mobile Money
+ORD-0133,2026-02-07,Western,Esther,Smartphone,Electronics,4,907400,0.0,Bank Transfer
+ORD-0083,2026-02-07,Central,Alex,Printer Paper,Stationery,3,17700,0.08,Cash
+ORD-0055,2026-02-07,Central,Alex,Desk,Furniture,12,521900,0.08,Cash
+ORD-0141,2026-02-09,Western,Brian,Office Chair,Furniture,9,361000,0.0,Mobile Money
+ORD-0134,2026-02-12,Northern,Christine,Office Chair,Furniture,3,397000,0.0,Card
+ORD-0031,2026-02-12,Western,Daniel,Smartphone,Electronics,5,971900,0.1,Card
+ORD-0007,2026-02-14,Central,Daniel,Headphones,Electronics,5,120600,0.0,Mobile Money
+ORD-0135,2026-02-15,Northern,Daniel,Smartphone,Electronics,4,937500,0.1,Mobile Money
+ORD-0009,2026-02-15,Western,Christine,Laptop,Electronics,6,2109400,0.02,Cash
+ORD-0137,2026-02-15,Central,Daniel,Office Chair,Furniture,3,368700,0.1,Card
+ORD-0038,2026-02-15,Eastern,Brian,Notebook,Stationery,5,8200,0.0,Cash
+ORD-0059,2026-02-16,Eastern,Christine,Pen Pack,Stationery,2,12400,0.02,Bank Transfer
+ORD-0015,2026-02-16,Northern,Faridah,Printer Paper,Stationery,12,17900,0.0,Cash
+ORD-0078,2026-02-16,Central,Christine,Pen Pack,Stationery,12,12700,0.1,Card
+ORD-0002,2026-02-16,Eastern,Brian,Notebook,Stationery,5,7900,0.05,Bank Transfer
+ORD-0131,2026-02-17,Eastern,Brian,Headphones,Electronics,7,122000,0.08,Mobile Money
+ORD-0084,2026-02-19,Northern,Esther,Desk,Furniture,2,498600,0.05,Mobile Money
+ORD-0052,2026-02-19,Central,Esther,Pen Pack,Stationery,9,11900,0.05,Bank Transfer
+ORD-0001,2026-02-20,Central,Alex,Pen Pack,Stationery,12,11700,0.02,Card
+ORD-0118,2026-02-21,Western,Brian,Office Chair,Furniture,4,377300,0.05,Card
+ORD-0061,2026-02-25,Central,Esther,Pen Pack,Stationery,1,12700,0.05,Bank Transfer
+ORD-0030,2026-02-26,Eastern,Brian,Desk,Furniture,8,500500,0.1,Card
+ORD-0127,2026-02-27,Central,Esther,Headphones,Electronics,8,114900,0.05,Mobile Money
+ORD-0036,2026-02-28,Central,Esther,Headphones,Electronics,2,123200,0.0,Card
+ORD-0026,2026-03-04,Central,Esther,Notebook,Stationery,7,8000,0.0,Cash
+ORD-0048,2026-03-04,Central,Faridah,Printer Paper,Stationery,6,18800,0.08,Card
+ORD-0147,2026-03-05,Western,Daniel,Pen Pack,Stationery,6,11900,0.05,Cash
+ORD-0046,2026-03-07,Western,Alex,Laptop,Electronics,1,2238200,0.0,Card
+ORD-0062,2026-03-09,Northern,Esther,Notebook,Stationery,12,7600,0.08,Bank Transfer
+ORD-0053,2026-03-10,Eastern,Christine,Headphones,Electronics,4,123600,0.1,Bank Transfer
+ORD-0018,2026-03-13,Central,Faridah,Pen Pack,Stationery,2,11600,0.02,Bank Transfer
+ORD-0110,2026-03-16,Northern,Daniel,Notebook,Stationery,1,7700,0.0,Mobile Money
+ORD-0017,2026-03-17,Eastern,Brian,Laptop,Electronics,3,2084500,0.0,Bank Transfer
+ORD-0011,2026-03-19,Northern,Esther,Laptop,Electronics,7,2158700,0.0,Cash
+ORD-0008,2026-03-20,Western,Daniel,Notebook,Stationery,10,8100,0.0,Card
+ORD-0143,2026-03-21,Eastern,Alex,Printer Paper,Stationery,6,17400,0.02,Card
+ORD-0085,2026-03-22,Eastern,Esther,Desk,Furniture,5,504800,0.05,Bank Transfer
+ORD-0016,2026-03-26,Western,Alex,Office Chair,Furniture,4,374600,0.1,Card
+ORD-0112,2026-03-27,Northern,Esther,Laptop,Electronics,4,2247600,0.0,Mobile Money
+ORD-0138,2026-03-28,Northern,Christine,Printer Paper,Stationery,10,18600,0.05,Bank Transfer
+ORD-0040,2026-03-28,Northern,Faridah,Pen Pack,Stationery,11,11500,0.05,Mobile Money
+ORD-0106,2026-03-30,Western,Faridah,Office Chair,Furniture,3,379000,0.0,Cash
+ORD-0004,2026-03-31,Central,Faridah,Printer Paper,Stationery,12,17000,0.05,Bank Transfer
+ORD-0097,2026-04-01,Western,Brian,Notebook,Stationery,5,8300,0.0,Cash
+ORD-0116,2026-04-05,Central,Daniel,Printer Paper,Stationery,10,17300,0.1,Bank Transfer
+ORD-0107,2026-04-07,Eastern,Christine,Notebook,Stationery,9,7500,0.0,Card
+ORD-0086,2026-04-08,Eastern,Faridah,Pen Pack,Stationery,2,12200,0.0,Bank Transfer
+ORD-0145,2026-04-09,Central,Daniel,Desk,Furniture,9,540800,0.1,Card
+ORD-0075,2026-04-09,Eastern,Daniel,Laptop,Electronics,6,2235300,0.05,Card
+ORD-0150,2026-04-10,Eastern,Christine,Office Chair,Furniture,12,366400,0.0,Bank Transfer
+ORD-0044,2026-04-10,Northern,Faridah,Desk,Furniture,8,545600,0.1,Mobile Money
+ORD-0042,2026-04-11,Western,Christine,Smartphone,Electronics,7,967100,0.05,Bank Transfer
+ORD-0111,2026-04-11,Northern,Esther,Headphones,Electronics,12,124700,0.0,Bank Transfer
+ORD-0144,2026-04-12,Central,Faridah,Smartphone,Electronics,1,909500,0.08,Mobile Money
+ORD-0087,2026-04-13,Western,Alex,Laptop,Electronics,9,2080300,0.05,Cash
+ORD-0119,2026-04-13,Northern,Faridah,Printer Paper,Stationery,6,17500,0.0,Bank Transfer
+ORD-0130,2026-04-16,Eastern,Brian,Headphones,Electronics,2,119500,0.05,Card
+ORD-0060,2026-04-19,Central,Daniel,Pen Pack,Stationery,11,12000,0.05,Mobile Money
+ORD-0034,2026-04-21,Northern,Christine,Desk,Furniture,9,538100,0.08,Cash
+ORD-0019,2026-04-22,Northern,Faridah,Headphones,Electronics,5,120500,0.0,Mobile Money
+ORD-0122,2026-04-24,Central,Christine,Notebook,Stationery,1,7600,0.08,Mobile Money
+ORD-0049,2026-04-25,Central,Daniel,Laptop,Electronics,11,2225600,0.1,Mobile Money
+ORD-0126,2026-04-28,Western,Daniel,Printer Paper,Stationery,11,19000,0.1,Mobile Money
+ORD-0057,2026-04-29,Northern,Daniel,Headphones,Electronics,11,117200,0.1,Bank Transfer
+ORD-0090,2026-05-03,Western,Esther,Laptop,Electronics,6,2195100,0.0,Card
+ORD-0056,2026-05-03,Western,Brian,Notebook,Stationery,8,7900,0.08,Bank Transfer
+ORD-0010,2026-05-06,Central,Christine,Office Chair,Furniture,3,366700,0.1,Card
+ORD-0045,2026-05-07,Eastern,Daniel,Desk,Furniture,6,494600,0.0,Cash
+ORD-0029,2026-05-08,Northern,Christine,Notebook,Stationery,10,8500,0.0,Bank Transfer
+ORD-0139,2026-05-08,Eastern,Daniel,Office Chair,Furniture,7,386100,0.02,Card
+ORD-0041,2026-05-09,Western,Esther,Notebook,Stationery,5,7700,0.05,Mobile Money
+ORD-0132,2026-05-11,Northern,Daniel,Smartphone,Electronics,6,981800,0.05,Card
+ORD-0081,2026-05-12,Eastern,Faridah,Office Chair,Furniture,10,400800,0.0,Mobile Money
+ORD-0105,2026-05-12,Eastern,Daniel,Desk,Furniture,4,505100,0.05,Mobile Money
+ORD-0066,2026-05-13,Western,Daniel,Smartphone,Electronics,4,941400,0.05,Cash
+ORD-0079,2026-05-16,Western,Brian,Laptop,Electronics,8,2321700,0.0,Bank Transfer
+ORD-0146,2026-05-17,Western,Daniel,Desk,Furniture,10,531300,0.1,Cash
+ORD-0148,2026-05-18,Western,Daniel,Smartphone,Electronics,6,985600,0.0,Bank Transfer
+ORD-0050,2026-05-18,Western,Esther,Printer Paper,Stationery,1,17400,0.1,Cash
+ORD-0027,2026-05-20,Central,Daniel,Headphones,Electronics,1,124800,0.05,Cash
+ORD-0070,2026-05-23,Eastern,Alex,Office Chair,Furniture,3,363400,0.1,Mobile Money
+ORD-0096,2026-05-28,Eastern,Brian,Headphones,Electronics,10,127100,0.05,Mobile Money
+ORD-0023,2026-05-29,Western,Esther,Laptop,Electronics,3,2316500,0.0,Cash
+ORD-0088,2026-05-30,Eastern,Christine,Laptop,Electronics,10,2210300,0.05,Mobile Money
+ORD-0092,2026-05-31,Eastern,Esther,Office Chair,Furniture,11,391700,0.0,Mobile Money
+ORD-0098,2026-05-31,Northern,Faridah,Notebook,Stationery,9,7700,0.08,Bank Transfer
+ORD-0054,2026-05-31,Eastern,Alex,Printer Paper,Stationery,1,18000,0.05,Card
+ORD-0077,2026-06-03,Eastern,Brian,Laptop,Electronics,1,2184400,0.0,Cash
+ORD-0140,2026-06-03,Northern,Brian,Pen Pack,Stationery,1,12600,0.1,Bank Transfer
+ORD-0121,2026-06-05,Eastern,Christine,Smartphone,Electronics,6,989400,0.02,Mobile Money
+ORD-0005,2026-06-06,Eastern,Faridah,Desk,Furniture,3,527000,0.02,Mobile Money
+ORD-0128,2026-06-06,Central,Esther,Printer Paper,Stationery,8,18900,0.02,Bank Transfer
+ORD-0149,2026-06-06,Western,Christine,Pen Pack,Stationery,11,11900,0.1,Card
+ORD-0071,2026-06-08,Eastern,Brian,Office Chair,Furniture,5,396700,0.1,Card
+ORD-0076,2026-06-10,Western,Brian,Printer Paper,Stationery,7,17500,0.05,Bank Transfer
+ORD-0037,2026-06-11,Central,Esther,Pen Pack,Stationery,6,12300,0.05,Cash
+ORD-0067,2026-06-13,Western,Alex,Printer Paper,Stationery,2,17600,0.1,Bank Transfer
+ORD-0115,2026-06-15,Eastern,Brian,Desk,Furniture,5,513200,0.1,Bank Transfer
+ORD-0003,2026-06-17,Central,Esther,Smartphone,Electronics,12,997600,0.08,Bank Transfer
+ORD-0129,2026-06-18,Western,Christine,Headphones,Electronics,8,124300,0.0,Card
+ORD-0080,2026-06-20,Northern,Brian,Office Chair,Furniture,11,397700,0.08,Bank Transfer
+ORD-0068,2026-06-21,Eastern,Christine,Desk,Furniture,11,536100,0.0,Cash
+ORD-0047,2026-06-27,Western,Esther,Pen Pack,Stationery,2,12500,0.08,Bank Transfer
+ORD-0020,2026-06-27,Central,Brian,Headphones,Electronics,12,123100,0.08,Cash
+ORD-0058,2026-06-27,Western,Faridah,Laptop,Electronics,9,2329600,0.08,Cash
+ORD-0120,2026-06-28,Western,Faridah,Smartphone,Electronics,8,928200,0.0,Cash
+ORD-0028,2026-06-29,Northern,Faridah,Headphones,Electronics,5,122300,0.05,Bank Transfer
+ORD-0093,2026-06-29,Northern,Esther,Pen Pack,Stationery,11,11600,0.0,Mobile Money
